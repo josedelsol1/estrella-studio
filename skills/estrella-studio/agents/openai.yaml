@@ -1,0 +1,4 @@
+interface:
+  display_name: "Estrella Studio"
+  short_description: "Anima capas y exporta videos con Estrella Studio"
+  default_prompt: "Usa $estrella-studio para animar una escena y exportar el MP4."
